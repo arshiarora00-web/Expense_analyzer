@@ -2,11 +2,19 @@
 
 ![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-Modular%20OOP-2E7D32?style=for-the-badge)
+<<<<<<< HEAD
 ![Storage](https://img.shields.io/badge/Persistence-MySQL%20%2B%20JDBC-0288D1?style=for-the-badge)
 ![Institution](https://img.shields.io/badge/Chitkara%20University-B.E.%20CSE-6A1B9A?style=for-the-badge)
 
 > **A robust, console-driven personal finance and expense intelligence engine built in Java.**  
 > Designed to capture daily transactions, infer spending categories automatically from natural descriptions, enforce monthly budget thresholds with proactive multi-tier alerts, and persist structured financial state across sessions with MySQL database persistence through JDBC.
+=======
+![Storage](https://img.shields.io/badge/Persistence-Binary%20Serialization-0288D1?style=for-the-badge)
+![Institution](https://img.shields.io/badge/Chitkara%20University-B.E.%20CSE-6A1B9A?style=for-the-badge)
+
+> **A robust, console-driven personal finance and expense intelligence engine built in Java.**  
+> Designed to capture daily transactions, infer spending categories automatically from natural descriptions, enforce monthly budget thresholds with proactive multi-tier alerts, and persist structured financial state across sessions without external database dependencies.
+>>>>>>> 515776be0bd31af92ede389fb498957b1595d918
 
 ---
 
@@ -15,7 +23,11 @@
 1. [Project Overview & Academic Context](#-project-overview--academic-context)
 2. [Core Capabilities & Functional Breakdown](#-core-capabilities--functional-breakdown)
 3. [System Architecture & Module Responsibilities](#-system-architecture--module-responsibilities)
+<<<<<<< HEAD
 4. [Data Persistence & MySQL/JDBC Storage Mechanism](#-data-persistence--file-storage-mechanism)
+=======
+4. [Data Persistence & File Storage Mechanism](#-data-persistence--file-storage-mechanism)
+>>>>>>> 515776be0bd31af92ede389fb498957b1595d918
 5. [Installation & Execution Guide](#-installation--execution-guide)
 6. [Complete CLI Command Reference](#-complete-cli-command-reference)
 7. [End-to-End Walkthrough & Sample Outputs](#-end-to-end-walkthrough--sample-outputs)
@@ -32,7 +44,11 @@ Managing personal finances manually often leads to untracked micro-expenses, del
 - **Course:** Programming in Java (`25CSE0202`)
 - **Program:** Bachelor of Engineering in Computer Science & Engineering (B.E. CSE — 3rd Semester)
 - **Institution:** Chitkara University, Punjab
+<<<<<<< HEAD
 - **Language & Runtime:** 100% Core Java (`JDK 17+`, MySQL Connector/J runtime dependency)
+=======
+- **Language & Runtime:** 100% Core Java (`JDK 17+`, zero third-party runtime libraries required)
+>>>>>>> 515776be0bd31af92ede389fb498957b1595d918
 
 ---
 
@@ -84,8 +100,13 @@ The codebase follows a **Separation of Concerns (SoC)** design, dividing data mo
     │   ├── BudgetService.java            # Monthly budget registry, 80%/100% threshold evaluator & alert engine
     │   ├── DateFilterService.java        # Inclusive date-boundary filtering & range summation logic
     │   └── BudgetExceededException.java  # Custom domain exception representing monthly budget limit breaches
+<<<<<<< HEAD
     ├── MySQL expenses table               # Persistent expense records
     ├── MySQL monthly_budgets table        # Persistent monthly budget records
+=======
+    ├── expenses.dat                      # Auto-generated binary store for serialized Expense objects
+    ├── budgets.dat                       # Auto-generated binary store for monthly budget mappings
+>>>>>>> 515776be0bd31af92ede389fb498957b1595d918
     └── SmartExpensePatternAnalyzer.iml   # IntelliJ IDEA module configuration file
 
 ### Detailed Class Specifications
@@ -105,7 +126,11 @@ The codebase follows a **Separation of Concerns (SoC)** design, dividing data mo
 
 ---
 
+<<<<<<< HEAD
 ## 💾 Data Persistence & MySQL/JDBC Storage Mechanism
+=======
+## 💾 Data Persistence & File Storage Mechanism
+>>>>>>> 515776be0bd31af92ede389fb498957b1595d918
 
 Instead of requiring a heavy external SQL database setup, the application uses **Java Object Serialization** (`ObjectOutputStream` & `ObjectInputStream`) for seamless local state persistence:
 
